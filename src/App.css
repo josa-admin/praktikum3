@@ -1,0 +1,15 @@
+/* Local component overrides and small utilities */
+.site{display:flex;flex-direction:column;min-height:100vh}
+main{flex:1}
+.header-inner .brand{letter-spacing:0.2px}
+.hero-ctas .btn{margin-right:10px}
+.hero-ctas .btn:last-child{margin-right:0}
+
+.project-thumb{height:140px;border-radius:8px;background:linear-gradient(135deg, rgba(124,58,237,0.14), rgba(3,105,161,0.06));display:block;margin-bottom:12px}
+
+.about-grid{display:grid;grid-template-columns:420px 1fr;gap:var(--gap);align-items:start}
+.about-card{background:var(--card);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+
+@media (max-width:900px){
+  .about-grid{grid-template-columns:1fr}
+}
